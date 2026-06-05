@@ -1,0 +1,26 @@
+{
+  imports = [
+    ./mime-apps.nix
+    ./shell/cli-tools.nix
+    ./shell/dev-tools.nix
+    ./shell/fastfetch.nix
+    ./shell/git.nix
+    ./shell/kitty.nix
+    ./shell/nano.nix
+    ./shell/starship.nix
+    ./shell/zsh.nix
+    ./desktop/hypridle.nix
+    ./desktop/hyprland.nix
+    ./desktop/hyprlock.nix
+    ./desktop/hyprpaper.nix
+    ./desktop/mpv.nix
+    ./desktop/nemo.nix
+    ./desktop/programs.nix
+    ./desktop/rofi.nix
+    ./desktop/styling.nix
+    ./desktop/waybar.nix
+    ./desktop/wlogout.nix
+    ./apps/zen-browser.nix
+    ./apps/vscode.nix
+  ];
+}
