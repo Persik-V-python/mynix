@@ -68,10 +68,8 @@ Note the UUIDs for your root and boot partitions.
 nix-shell -p git
 
 # Create directory and clone
-git clone https://github.com/YOUR_USERNAME/nixos-config.git /mnt/home/nidarin/nixos-config
+git clone https://github.com/Persik-V-python/mynix.git /mnt/home/nidarin/nixos-config
 ```
-
-Or if you already have the repo on another device, copy it to `/mnt/home/nidarin/nixos-config/mynix/`.
 
 ### 6. Update hardware-configuration.nix
 
